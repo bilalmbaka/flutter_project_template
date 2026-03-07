@@ -33,7 +33,7 @@ enum TransactionStatus {
   Color get color {
     switch (this) {
       case TransactionStatus.success:
-        return AppColors.green;
+        return AppColors.primaryColor;
       case TransactionStatus.reversed:
         return AppColors.orange;
       case TransactionStatus.pending:
