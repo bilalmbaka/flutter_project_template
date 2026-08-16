@@ -1,4 +1,4 @@
-package com.example.wastemonie_mobile_app_v2
+package com.scaffold
 
 import io.flutter.embedding.android.FlutterActivity
 
