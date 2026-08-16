@@ -65,7 +65,7 @@ android {
         }
     }
 
-        flavorDimensions += "app"
+    flavorDimensions += "app"
 
     productFlavors {
         create("production") {

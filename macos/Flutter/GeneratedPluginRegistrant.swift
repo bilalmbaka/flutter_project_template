@@ -6,7 +6,7 @@ import FlutterMacOS
 import Foundation
 
 import awesome_notifications
-import file_picker
+import file_picker_darwin
 import file_selector_macos
 import firebase_analytics
 import firebase_core
