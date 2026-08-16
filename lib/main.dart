@@ -8,7 +8,7 @@ import 'package:flutter_timezone/flutter_timezone.dart';
 import 'package:shimmer/main.dart';
 import 'package:timezone/data/latest_10y.dart';
 import 'package:timezone/timezone.dart';
-import 'package:wastemonie_mobile_app_v2/core/helpers/app_configuation.dart';
+import 'package:scaffold/core/helpers/app_configuation.dart';
 import 'package:wastemonie_mobile_app_v2/services/bug_tracker_service.dart';
 
 void main() async {
