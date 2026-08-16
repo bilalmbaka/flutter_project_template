@@ -1,5 +1,5 @@
-import 'package:wastemonie_mobile_app_v2/core/enums/currencies_enum.dart';
-import 'package:wastemonie_mobile_app_v2/core/helpers/currency_helper.dart';
+import 'package:scaffold/core/enums/currencies_enum.dart';
+import 'package:scaffold/core/helpers/currency_helper.dart';
 
 extension DoubleExtension on double {
   String formatCurrency({

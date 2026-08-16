@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:wastemonie_mobile_app_v2/core/constants/app_constants.dart';
-import 'package:wastemonie_mobile_app_v2/services/shared_pres_service.dart';
+import 'package:scaffold/core/constants/app_constants.dart';
+import 'package:scaffold/services/shared_pres_service.dart';
 
 final themeViewModel = ValueNotifier<ThemeViewModel>(
   ThemeViewModel(sharedPrefsService: SharedPrefsService()),
@@ -9,8 +9,7 @@ final themeViewModel = ValueNotifier<ThemeViewModel>(
 class ThemeViewModel extends ChangeNotifier {
   final AbstractSharedPrefsService _sharedPrefsService;
 
-  ThemeViewModel({required SharedPrefsService sharedPrefsService})
-    : _sharedPrefsService = sharedPrefsService;
+  ThemeViewModel({required SharedPrefsService this._sharedPrefsService});
 
   ThemeMode _themeMode = ThemeMode.system;
 

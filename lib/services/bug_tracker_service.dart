@@ -1,7 +1,7 @@
 import 'package:firebase_crashlytics/firebase_crashlytics.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
-import 'package:wastemonie_mobile_app_v2/core/helpers/helpers.dart';
+import 'package:scaffold/core/helpers/helpers.dart';
 
 class BugTrackerService {
   BugTrackerService._internal();

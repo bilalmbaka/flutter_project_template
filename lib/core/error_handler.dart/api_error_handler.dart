@@ -2,7 +2,7 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:dio/dio.dart';
-import 'package:wastemonie_mobile_app_v2/core/error_handler.dart/exception_types.dart';
+import 'package:scaffold/core/error_handler.dart/exception_types.dart';
 
 class ApiErrorHandler {
   static ApiException handleException({

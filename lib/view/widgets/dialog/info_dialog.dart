@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:wastemonie_mobile_app_v2/core/extensions/build_context_extension.dart';
-import 'package:wastemonie_mobile_app_v2/core/style/app_colors.dart';
-import 'package:wastemonie_mobile_app_v2/view/widgets/buttons/plain_button.dart';
+import 'package:scaffold/core/extensions/build_context_extension.dart';
+import 'package:scaffold/core/style/app_colors.dart';
+import 'package:scaffold/view/widgets/buttons/plain_button.dart';
 
 class InfoDialog extends StatelessWidget {
   final String title;

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:wastemonie_mobile_app_v2/view/widgets/text_fields/text_field.dart';
+import 'package:scaffold/view/widgets/text_fields/text_field.dart';
 
 class ContainerTextField extends StatelessWidget {
   const ContainerTextField({

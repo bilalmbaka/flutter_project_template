@@ -2,10 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:wastemonie_mobile_app_v2/core/helpers/helpers.dart';
-import 'package:wastemonie_mobile_app_v2/core/routes/app_routes.dart';
-import 'package:wastemonie_mobile_app_v2/core/style/theme.dart';
-import 'package:wastemonie_mobile_app_v2/viewmodels/theme_viewmodel.dart';
+import 'package:scaffold/core/helpers/helpers.dart';
+import 'package:scaffold/core/routes/app_routes.dart';
+import 'package:scaffold/core/style/theme.dart';
+import 'package:scaffold/viewmodels/theme_viewmodel.dart';
 import 'l10n/app_localizations.dart';
 
 class MyApp extends ConsumerStatefulWidget {

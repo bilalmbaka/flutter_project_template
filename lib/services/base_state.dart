@@ -1,4 +1,4 @@
-import 'package:wastemonie_mobile_app_v2/core/enums/enums.dart';
+import 'package:scaffold/core/enums/enums.dart';
 
 class RequestResponse {
   final Status status;

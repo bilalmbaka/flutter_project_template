@@ -3,8 +3,8 @@ import 'dart:io';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
-import 'package:wastemonie_mobile_app_v2/core/helpers/helpers.dart';
-import 'package:wastemonie_mobile_app_v2/core/style/app_colors.dart';
+import 'package:scaffold/core/helpers/helpers.dart';
+import 'package:scaffold/core/style/app_colors.dart';
 
 class GlobalTickerProvider implements TickerProvider {
   static final GlobalTickerProvider _instance =
@@ -38,7 +38,8 @@ class DialogHelpers<T> {
       isDismissible: isDismissible,
       enableDrag: enableDrag,
       elevation: elevation,
-      shape: shape ??
+      shape:
+          shape ??
           (borderRadius != null
               ? RoundedRectangleBorder(
                   borderRadius: BorderRadius.circular(borderRadius),

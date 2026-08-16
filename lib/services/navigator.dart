@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
-import 'package:wastemonie_mobile_app_v2/core/helpers/helpers.dart';
-import 'package:wastemonie_mobile_app_v2/core/routes/app_routes.dart';
+import 'package:scaffold/core/helpers/helpers.dart';
+import 'package:scaffold/core/routes/app_routes.dart';
 
 class AppNavigator {
   const AppNavigator();

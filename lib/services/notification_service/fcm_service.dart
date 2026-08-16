@@ -2,7 +2,7 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:firebase_messaging/firebase_messaging.dart';
-import 'package:wastemonie_mobile_app_v2/data/models/push_notification_model.dart';
+import 'package:scaffold/data/models/push_notification_model.dart';
 
 // Port name for isolate communication
 @pragma('vm:entry-point')

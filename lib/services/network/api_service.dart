@@ -4,11 +4,11 @@ import 'dart:io';
 import 'package:dio/dio.dart';
 import 'package:flutter/foundation.dart';
 import 'package:pretty_dio_logger/pretty_dio_logger.dart';
-import 'package:wastemonie_mobile_app_v2/core/error_handler.dart/api_error_handler.dart';
-import 'package:wastemonie_mobile_app_v2/core/helpers/app_configuation.dart';
-import 'package:wastemonie_mobile_app_v2/domain/entities/progress.dart';
-import 'package:wastemonie_mobile_app_v2/domain/entities/response.dart';
-import 'package:wastemonie_mobile_app_v2/services/network/interceptors/auth_interceptor.dart';
+import 'package:scaffold/core/error_handler.dart/api_error_handler.dart';
+import 'package:scaffold/core/helpers/app_configuation.dart';
+import 'package:scaffold/domain/entities/progress.dart';
+import 'package:scaffold/domain/entities/response.dart';
+import 'package:scaffold/services/network/interceptors/auth_interceptor.dart';
 import '../base_state.dart';
 
 final StreamController<Progress> sendProgressController =

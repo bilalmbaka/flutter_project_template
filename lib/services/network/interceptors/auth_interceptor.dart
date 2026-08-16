@@ -3,11 +3,11 @@ import 'dart:async';
 import 'package:dio/dio.dart';
 import 'package:flutter/material.dart';
 import 'package:jwt_decoder/jwt_decoder.dart';
-import 'package:wastemonie_mobile_app_v2/core/constants/app_constants.dart';
-import 'package:wastemonie_mobile_app_v2/core/helpers/app_configuation.dart';
-import 'package:wastemonie_mobile_app_v2/core/helpers/helpers.dart';
-import 'package:wastemonie_mobile_app_v2/core/routes/app_routes.dart';
-import 'package:wastemonie_mobile_app_v2/services/shared_pres_service.dart';
+import 'package:scaffold/core/constants/app_constants.dart';
+import 'package:scaffold/core/helpers/app_configuation.dart';
+import 'package:scaffold/core/helpers/helpers.dart';
+import 'package:scaffold/core/routes/app_routes.dart';
+import 'package:scaffold/services/shared_pres_service.dart';
 
 class AuthInterceptor extends Interceptor {
   const AuthInterceptor({this.accesstoken});

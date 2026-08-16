@@ -1,5 +1,5 @@
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:wastemonie_mobile_app_v2/core/error_handler.dart/local_storage_error_handler.dart';
+import 'package:scaffold/core/error_handler.dart/local_storage_error_handler.dart';
 
 abstract class AbstractSharedPrefsService {
   Future<void> clearData();

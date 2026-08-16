@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:wastemonie_mobile_app_v2/core/enums/app_flavor_enum.dart';
+import 'package:scaffold/core/enums/app_flavor_enum.dart';
 
 final appConfiguration = ValueNotifier<AppConfiguation>(AppConfiguation());
 

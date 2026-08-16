@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:wastemonie_mobile_app_v2/view/widgets/image_view.dart';
+import 'package:scaffold/view/widgets/image_view.dart';
 
 class ProfilePicture extends StatelessWidget {
   final String imageUrl;

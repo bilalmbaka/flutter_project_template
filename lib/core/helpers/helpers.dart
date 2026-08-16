@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:logger/logger.dart';
-import 'package:wastemonie_mobile_app_v2/core/enums/enums.dart';
-import 'package:wastemonie_mobile_app_v2/core/style/app_colors.dart';
+import 'package:scaffold/core/enums/enums.dart';
+import 'package:scaffold/core/style/app_colors.dart';
 
 class AppHelpers {
   static EdgeInsets defaultPadding({

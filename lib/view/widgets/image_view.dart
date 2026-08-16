@@ -1,10 +1,11 @@
 import 'dart:io';
 
+import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
-import 'package:wastemonie_mobile_app_v2/core/helpers/helpers.dart';
-import 'package:wastemonie_mobile_app_v2/core/style/app_colors.dart';
+import 'package:scaffold/core/helpers/helpers.dart';
+import 'package:scaffold/core/style/app_colors.dart';
 
 enum FileSource { asset, storage, network }
 
@@ -17,6 +18,7 @@ class ImageView extends StatelessWidget {
   final double scale;
   final BoxFit fit;
   final double? borderRadius;
+  final Alignment alignment;
 
   const ImageView({
     super.key,
@@ -27,12 +29,13 @@ class ImageView extends StatelessWidget {
     this.color,
     this.scale = 1.0,
     this.fit = BoxFit.cover,
+    this.alignment = Alignment.center,
     this.borderRadius,
   });
 
   @override
   Widget build(BuildContext context) {
-    Widget child = SizedBox.shrink();
+    Widget child = const SizedBox.shrink();
 
     if (imageSource == FileSource.asset) {
       if (image.endsWith('svg')) {
@@ -67,43 +70,37 @@ class ImageView extends StatelessWidget {
       );
     }
     if (imageSource == FileSource.network) {
-      child = Image.network(
-        image,
-        width: width,
-        height: height,
-        color: color,
-        scale: scale,
+      child = CachedNetworkImage(
+        imageUrl: image,
         fit: fit,
-        loadingBuilder: (context, child, loadingProgress) {
-          if (loadingProgress == null) return child;
-
+        color: color,
+        alignment: alignment,
+        progressIndicatorBuilder: (context, child, downloadProgress) {
           return Container(
             width: width ?? 50,
             height: height ?? 50,
-            padding: EdgeInsets.all(10),
+            padding: const EdgeInsets.all(10),
             decoration: BoxDecoration(
               shape: BoxShape.circle,
               color: AppHelpers.isDarkMode(context)
                   ? AppColors.grey
                   : AppColors.grey12,
             ),
-            child: CupertinoActivityIndicator(),
+            child: const CupertinoActivityIndicator(),
           );
         },
-        errorBuilder: (context, error, stackTrace) {
-          return Container(
-            width: width ?? 50,
-            height: height ?? 50,
-            padding: EdgeInsets.all(10),
-            decoration: BoxDecoration(
-              shape: BoxShape.circle,
-              color: AppHelpers.isDarkMode(context)
-                  ? AppColors.grey
-                  : AppColors.grey12,
-            ),
-            child: Icon(Icons.image),
-          );
-        },
+        errorWidget: (context, error, stackTrace) => Container(
+          width: width ?? 50,
+          height: height ?? 50,
+          padding: const EdgeInsets.all(10),
+          decoration: BoxDecoration(
+            shape: BoxShape.circle,
+            color: AppHelpers.isDarkMode(context)
+                ? AppColors.grey
+                : AppColors.grey12,
+          ),
+          child: const Icon(Icons.image),
+        ),
       );
     }
     return ClipRRect(

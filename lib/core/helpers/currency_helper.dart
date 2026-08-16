@@ -1,5 +1,5 @@
 import 'package:intl/intl.dart';
-import 'package:wastemonie_mobile_app_v2/core/enums/currencies_enum.dart';
+import 'package:scaffold/core/enums/currencies_enum.dart';
 
 class CurrencyHelper {
   static NumberFormat format({
